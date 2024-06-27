@@ -14,9 +14,14 @@
 • 创新中心Ubuntu笔记本环境【8核16G】：性能够用，无SSH卡死或Jenkins停服现象发生，但CI成功率比较低（大约1/30），目前看失败100%是由于与Github网络连接不稳定导致；
 • 清华CI云服务器环境【2核4G】：性能较低，仍然有90+%的概率发生SSH卡死或Jenkins停服现象发生，但只要不卡死，就可以成功跑完所有测例且生成报告（与Github连接稳定）
 
-
-
-
+* 《开发日志0619》
+1. 石磊老师的 lkmodel 项目的18个组件仓库2种架构的36条测例已经在清华云服务器环境跑通，用例通过率100%，CI总耗时约15分钟(CICV环境5分钟)，CI结果可正常回显在Github
+Commit列表页面；
+2. 应向老师要求，CI触发方式已经修改为每天定时且码仓有变化时触发（目前暂时配置为凌晨02:00，可按需定制）；
+3. 应向老师要求，CI报告或任务详情页面现在已支持免用户名和密码直接打开。演示网址集合，供参考：
+<> pipeline详情页： http://49.51.192.19:9095/job/github_test_lkmodel/
+<> test_report详情页：http://49.51.192.19:9095/job/github_test_lkmodel/31/allure/
+<> github_commit列表页： https://github.com/henshing/lkmodel/commits/tutorial
 
 
 
